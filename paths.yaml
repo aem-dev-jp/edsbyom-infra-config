@@ -1,0 +1,6 @@
+version: 1
+mappings:
+  - from: /
+    to: /index
+  - from: /home
+    to: /index

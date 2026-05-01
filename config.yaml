@@ -1,0 +1,22 @@
+# Helix 5 / AEM EDS Site Configuration
+# Authoritative source for site config.
+# Apply via: POST https://admin.hlx.page/config/{org}/{site}/site.json
+
+version: 1
+
+site:
+  contentBusId: "{contentBusId}"  # fill in after registration
+
+code:
+  owner: "{githubOrg}"
+  repo: "{siteRepo}"
+  ref: main
+
+content:
+  source:
+    # BYOM: raw GitHub content from eds-preview branch
+    url: "https://raw.githubusercontent.com/{contentOwner}/{contentRepo}/eds-preview"
+
+# Admin API ref is always main (fixed per design spec)
+# Preview: POST /preview/{org}/{site}/main/{path}
+# Publish: POST /live/{org}/{site}/main/{path}
